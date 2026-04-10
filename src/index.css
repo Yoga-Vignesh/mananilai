@@ -1,0 +1,25 @@
+body {
+  margin: 0;
+  font-family: Arial;
+}
+.app {
+  text-align: center;
+  padding: 50px;
+  height: 100vh;
+  transition: all 0.5s ease;
+}
+button {
+  margin: 10px;
+  padding: 10px 20px;
+  border: none;
+  cursor: pointer;
+}
+.happy {
+  background: #ffe066;
+}
+.sad {
+  background: #74c0fc;
+}
+.angry {
+  background: #ff6b6b;
+}
